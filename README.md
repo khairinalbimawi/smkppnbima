@@ -1,2 +1,0 @@
-# smkppnbima
-Civitas SMKPPN BIMA
